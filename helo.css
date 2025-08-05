@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  background-image: url('image.jpg');
+  background-size: cover;
+  height: 100%;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 10px 30px;
+  box-shadow: 0 2px 50px rgb(11, 116, 220);
+  border-radius: 10px;
+  position: fixed;
+  width: 100%;
+  z-index: 10;
+  top: 0px;
+  
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: rgb(255, 0, 0);
+}
+
+
+.name{
+    font-size: 20px;
+    font-weight: bold;
+    color: #4fa7e2;
+    text-align: center;
+    position: relative;
+    top: 100px;
+    
+}
+.name span{
+    color: white;
+    font-weight: 600;
+}
+
+.image{
+    position:relative;
+    box-shadow: 0 4px 20px rgb(19, 132, 202);
+    bottom: 150px;
+    width: 250px;
+    max-height: 400px;
+  /* animation: zoomInOut 2s ease-in-out infinite; */
+  
+}
+
+@keyframes zoomInOut {
+  0% {
+    transform: scale(1);     /* Normal size */
+  }
+  50% {
+    transform: scale(1.1);   /* Zoom in */
+  }
+  100% {
+    transform: scale(1);     /* Zoom out */
+  }
+}
+
+
+#about h2{
+    color: rgb(13, 13, 239);
+    font-weight: 800;
+    font-size: 40px;
+    
+    
+}
+#about p {
+  
+  background: rgba(255, 255, 255, 0.1); /* light glass-like */
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px); /* for glass blur */
+  -webkit-backdrop-filter: blur(8px);
+  max-width: 1000px;
+  margin: auto;
+  color: rgb(0, 0, 0);
+  text-shadow: 1px 1px 3px rgba(39, 5, 131, 0.6);
+  line-height: 3;
+    font-size: 20px;
+}
+
+#skills h2{
+   color: rgb(13, 13, 239);
+    font-weight: 800;
+    font-size: 40px;
+
+}
+
+#skills ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+#skills img {
+  width: 200px;
+  height: 200px;
+  transition: transform 0.3s;
+}
+
+#skills img:hover {
+  transform: rotate(360deg) scale(0.5);
+  transition: transform 1.5s;
+}
+
+#contact h2 {
+  color: rgb(13, 13, 239);
+  font-weight: 800;
+  font-size: 40px;
+}
+
+.form input{
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  color: #333;
+  
+  
+
+}
+
+.form label {
+  display: flex;
+  margin-bottom: 5px;
+  color: #000000;
+  justify-content: flex-start;
+  font-size: 30px;
+  font-weight: 700;
+  
+  
+
+}
+#message{
+    height: 100px;
+    
+}
+
+#submit {
+  background-color: #4fa7e2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100px;
+}
